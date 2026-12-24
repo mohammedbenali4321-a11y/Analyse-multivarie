@@ -1,4 +1,4 @@
-Project Name: Analyse multivarie (model ML)
+Project Name: Analyse multivarie evalule le model ML 
 
 Author: Mohamed BEN ALI
 
@@ -9,8 +9,8 @@ Field of Study (Filière): Digital & Artificial Intelligence (Digital et Intelli
 Specialty (Spécialité): Artificial Intelligence & Data Analytics (Technicien Spécialisé - 2nd Year)
 
 Project Creation Date: December(12) 23, 2026, 9:55
-
-Publication Date: December(1é) 23, 2026, 21:46
+ 
+Publication Date: December(12) 23, 2026, 21:46
 
 Environment / Tools: Python 3.14, Visual Studio Code, Scikit-learn, Pandas, statsmodels
 
