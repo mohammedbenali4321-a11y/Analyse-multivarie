@@ -12,6 +12,6 @@ Project Creation Date: December(12) 23, 2026, 9:55
  
 Publication Date: December(12) 23, 2026, 21:46
 
-Environment / Tools: Python 3.14, Visual Studio Code, Scikit-learn, Pandas, statsmodels
+Environment / Tools: Python 3.14.0, Visual Studio Code, Scikit-learn, Pandas, statsmodels
 
 Professor: BERRADI
